@@ -1,0 +1,12 @@
+{
+  "serviceLanguages": {
+    "api_gateway": "Node.js",
+    "order_service": "Python",
+    "inventory_service": "Python",
+    "notification_service": "Node.js"
+  },
+  "testData": {
+    "validOrderId": "ORD-101",
+    "traceIdForValidOrder": "9c780e05ef50ad31159ea13b3cadab8c"
+  }
+}
